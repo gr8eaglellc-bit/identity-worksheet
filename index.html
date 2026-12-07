@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>30-Day New Identity Worksheet</title>
+<meta name="description" content="A calm, step-by-step worksheet to name the beliefs you're leaving behind, practice the ones you want to live from, and track one small piece of evidence a day for 30 days. Type or say your answers. Everything stays on your device.">
+<meta name="theme-color" content="#FAF7F2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23E0B154'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app" class="wrap">
+  <header class="hdr">
+    <span class="brand">New Identity Worksheet</span>
+    <nav class="tabs" aria-label="Sections">
+      <button class="tab" id="tab-ws" type="button">Worksheet</button>
+      <button class="tab" id="tab-tr" type="button">30-day tracker</button>
+    </nav>
+    <span class="saved" id="saved" role="status" aria-live="polite"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Saved</span>
+    <button class="focus-toggle" id="focus" type="button" aria-pressed="false">Focus mode</button>
+  </header>
+  <div class="progress" id="progress" aria-hidden="false">
+    <div class="progress-label" id="plabel"></div>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="pbar"><i id="pfill"></i></div>
+  </div>
+  <main id="main" tabindex="-1" aria-live="polite"></main>
+  <footer class="foot" id="foot"></footer>
+</div>
+<div id="printRoot" aria-hidden="true"></div>
+<noscript><p class="wrap">This worksheet needs JavaScript to run. Nothing is sent anywhere. It all stays in your browser.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
