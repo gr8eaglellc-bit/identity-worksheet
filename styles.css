@@ -254,3 +254,7 @@ details.examples summary{cursor:pointer;padding:12px 0;min-height:44px;color:var
 .pair .pill{flex-wrap:wrap;border-radius:24px}
 .pair .iconbtn{width:40px;height:40px}
 @media (max-width:480px){.saved{font-size:.95rem}}
+
+.pair .pill .wave{min-width:40px}
+.pair .pill{flex-wrap:nowrap}
+.pair .pill .dur{min-width:2.4em}

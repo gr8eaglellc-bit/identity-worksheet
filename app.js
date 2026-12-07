@@ -286,7 +286,7 @@ function render() {
   const st = all[state.step];
   document.body.classList.toggle('focus', !!state.focus);
   $('#focus').setAttribute('aria-pressed', state.focus ? 'true' : 'false');
-  $('#focus').textContent = state.focus ? 'Exit focus' : 'Focus mode';
+  $('#focus').textContent = state.focus ? 'Exit focus' : 'Focus';
   $('#tab-ws').setAttribute('aria-current', st.t !== 'track');
   $('#tab-tr').setAttribute('aria-current', st.t === 'track');
   const total = all.length - 1, pct = Math.round(state.step / total * 100);
